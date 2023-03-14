@@ -13,3 +13,4 @@
 - There are multiple USB connector footprints. You can solder them all for fun or you can pick one to solder that is easiest for you to reach. This USB will only used for serial debugging so it's completely optional. You can solely use SWD to interface and flash firmware.
 - Test the USB connector connection ideally with a test sketch before you solder the buck converter module... because you won't be able to reach there with a soldering iron after that.
 - make sure to follow correct orientation, especially for the connectors because they are nightmare to fix.
+- The daisy chaining jumper is not used currently, this can change in the future.
