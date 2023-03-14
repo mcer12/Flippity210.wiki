@@ -1,4 +1,5 @@
-It works just like any other library that supports Adafruit GFX. The library model is pretty much the same as https://github.com/adafruit/Adafruit_SSD1306 and uses the same methods to work with the display. So with slight changes the examples from this library will work as well.
+It works just like any other library that supports Adafruit GFX. The library model is pretty much the same as https://github.com/adafruit/Adafruit_SSD1306 and uses the same methods to work with the display. So with slight changes the examples from this library will work as well for drawing shapes, text and such. This display is much smaller in resolution tho so you'll have to generate some tiny font or take advantage of this very useful set of tiny fonts:
+https://github.com/robjen/GFX_fonts
 
 Unique methods:
 
