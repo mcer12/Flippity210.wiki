@@ -6,6 +6,8 @@
 - 1k resistors for the led indicators assume orange / amber color leds. Should also work fine for red color leds.
 - In general, sourcing from aliexpress is not the safest bet.
 - Use mini or micro 1A-2A car fuse with appropriate fuse holder. See note in the schematic.
+- 24V (2A or more) high quality power source is needed, recommended MeanWell GST60A24-P1J or alternative. You can also use 12V power source but tweaks to the firmware need to be made for longer pulses and the dots will more often fail to flip.
+
 
 ## Assembly  
 - Double and triple check solder job of the high voltage drivers as well as make sure that the resistor arrays on the back side are soldered correctly. If you're not confident in your soldering skills, use lcsc assembly. This part is critical because a mistake in this area can and probably will damage your display (been there, done that).
