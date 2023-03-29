@@ -5,7 +5,7 @@
 
 ## Component sourcing  
 - Source the STM32 from known sites like LCSC. Since the STM32 shortage during pandemic, there's alot of clones and counterfeit chips. Those may or may not work, some can work *mostly* but not quite.
-- Even though the schematic says STM32F103C8T6 (64K flash), you can use higher memory versions with the same footprint, you can also use STM32F100 series equivalent which lacks USB support. If you disable USB support, you can also use STM32F103C6T6 (Only 32K flash) which barely fits (takes 99% of memory :D). STM32F103C6T6 is a budget option as it's available for <$1 but the chips are probably fake (but hey, they work so no biggie).
+- Even though the schematic says STM32F103C8T6 (64K flash), you can use higher memory versions with the same footprint, you can also use STM32F100 series equivalent which lacks USB support. If you disable USB support, you can also use STM32F103C6T6 (Only 32K flash) which barely fits (takes 99% of memory :D). STM32F103C6T6 is a budget option as it's available for <$1 on aliexpress but the chips are probably fake (but hey, they work so no biggie).
 - You can use alternatives for some of the components. See notes in the schematic.
 - 1k resistors for the led indicators assume orange / amber color leds. Should also work fine for red color leds.
 - In general, sourcing from aliexpress is not the safest bet.
