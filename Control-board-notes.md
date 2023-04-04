@@ -7,6 +7,9 @@ ESP-01 or custom ESP daughter board (gerber file + schematic included) can be us
 ## 24V to 5V Buck converter
 Make sure to set output voltage to 5V before soldering it to the board or solder before F2 is populated!
 
+## Daisy chain jumper
+There are two jumpers (A and B), which can be used in combination to select number of chained displays (1-4). Combinations are noted on the board.
+
 ## Leds
 1. BUSY - self explanatory
 2. LEDS - indicator of LEDs ON/OFF state
