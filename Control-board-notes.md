@@ -8,7 +8,7 @@ ESP-01 or custom ESP daughter board (gerber file + schematic included) can be us
 Make sure to set output voltage to 5V before soldering it to the board or solder before F2 is populated!
 
 ## Daisy chain jumper
-There are two jumpers (A and B), which can be used in combination to select number of chained displays (1-4). Combinations are noted on the board.
+There are two jumpers (A and B), which can be used in combination to select number of chained displays (1-4). Combinations are noted on the board. In theory you can use up to 8 displays but you have to modify the board firmware. STM32F103C6 also probably won't have enough memory so use a variant with higher memory.
 
 ## Leds
 1. BUSY - self explanatory
@@ -16,4 +16,4 @@ There are two jumpers (A and B), which can be used in combination to select numb
 3. SRCE - Current sourcing indicator for the flip dots
 4. SINK - Current sinking indicator for the flip dots
 
-Toggling Source and Sink simultaneously will destroy the board. Don't change the board FW unless you know what you're doing or you have some spare STM32s.
+Toggling Source and Sink simultaneously will destroy the board and/or driver chips on the display. Don't change the board FW unless you know what you're doing or you have some spare STM32 and driver chips and good soldering skills.
