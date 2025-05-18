@@ -1,16 +1,18 @@
 ## Shortcomings and notes about the design
 - Note that the display should be positioned vertically, otherwise it's more likely for the dots to fail to flip.
 - To save space and time, both board and display logic is 3.3V. This is not an issue except for the LED drivers. Those drivers require 5V and running them at 3.3V is out of spec. This manifests itself in some barely visible artifacts - some leds are very dimly lit when off. Personally I don't like the leds anyway, they are ugly and make the display less readable in daylight so I'll probably desolder them and add an option to add led lights to the enclosure. I find it quite unfortunate that the manufacturer didn't use leds with colored lens... one way to deal with the leds is to paint them green with permanent marker, this makes them much less distracting & keeps them working.
-- The board takes advantage of all available GPIOs and performance which I'm quite happy about.
+- The board takes advantage of all available STM32 GPIOs and performance which I'm quite happy about.
+
 
 ## Component sourcing  
-- Source the STM32 from known sites like LCSC. Since the STM32 shortage during pandemic, there's alot of clones and counterfeit chips. Those may or may not work, some can work *mostly* but not quite.
-- Even though the schematic says STM32F103C8T6 (64K flash), you can use higher memory versions with the same footprint, you can also use STM32F100 series equivalent which lacks USB support. If you disable USB support, you can also use STM32F103C6T6 (Only 32K flash) which barely fits (takes 99% of memory :D). STM32F103C6T6 is a budget option as it's available for <$1 on aliexpress but the chips are probably fake (but hey, they work so no biggie).
+- Source the STM32 from known sites like LCSC to avoid fakes.
+- STM32 clones Geehy APM32F103C8 and APM32F103CB variants are 1:1 compatible with the STM originals and can be used.
+- Even though the schematic says STM32F103C8T6 (64K flash), you can use higher memory versions with the same footprint like STM32F103CBT6 or aforementioned Geehy clones.
+- STM32F103C6T6 (Only 32K flash) can be used but you will have to disable "dissolve" animation and limit to only 2 displays in daisy-chain.
 - You can use alternatives for some of the components. See notes in the schematic.
-- 1k resistors for the led indicators assume orange / amber color leds. Should also work fine for red color leds.
-- In general, sourcing from aliexpress is not the safest bet.
-- Use mini or micro 1A-2A car fuse with appropriate fuse holder. See note in the schematic.
-- 24V (2A or more) high quality power source is needed, recommended MeanWell GST60A24-P1J or alternative. You can also use 12V power source but tweaks to the firmware need to be made for longer pulses and the dots will more often fail to flip.
+- 1k resistors for the led indicators assume orange / amber / red color leds. If it's too bright, replace with a higher value.
+- Use mini or micro 1A-2A car fuse with appropriate fuse holder. See note in the schematic. Use well known brand fuses, safety first!
+- 24V (2A) high quality power source is needed, recommended MeanWell GST60A24-P1J or alternative. You can also use 12V power source but the dots will be a little lazy.
 
 
 ## Assembly
