@@ -14,8 +14,11 @@
 - Use mini or micro 1A-2A car fuse with appropriate fuse holder. See note in the schematic. Use well known brand fuses, safety first!
 - 24V (2A) high quality power source is needed, recommended MeanWell GST60A24-P1J or alternative. You can also use 12V power source but the dots will be a little lazy.
 
+## Assembly notes for V3 board
+- ESP8266 circuit is optional and is demarked on the PCB, you can skip it if you intend to use the board with a different MCU
+- STM32 USB connector is also optional, if you don't want to mess with the firmware, you can just flash the STM32 via SWD once and that's it.
 
-## Assembly
+## Assembly notes for V2.1 board (deprecated)
 - Double and triple check solder job of the high voltage drivers as well as make sure that the resistor arrays on the back side are soldered correctly. If you're not confident in your soldering skills, use lcsc assembly. This part is critical because a mistake in this area can and probably will damage your display (been there, done that).
 - Solder F2 fuse *AFTER* you set output voltage of the buck converter to 5V, 1117 LDO won't be happy getting fed 24V.
 - There are multiple USB connector footprints. You can solder them all for fun or you can pick one to solder that is easiest for you to reach in your project. This USB will only used for serial debugging so it's completely optional. You can solely use SWD to interface and flash firmware.
