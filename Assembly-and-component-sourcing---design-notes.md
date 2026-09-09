@@ -8,7 +8,7 @@
 - Source the STM32 from known sites like LCSC / Mouser to avoid fakes.
 - STM32F103C6T6 is now the recommended MCU and supports full functionality with the latest V3X firmware, this firmware is backwards compatible with V3 and V2.1 boards.
 - STM32F103C8T6 (64K flash) and STM32F103CBT6 (128K flash) can also be used with STM32F103C8 version of the firmware.
-- You can use alternatives for some of the components. See notes in the schematic.
+- You can use substitutes for some of the components. See notes in the schematic.
 - 1k resistors for the led indicators assume orange / amber / red color leds. If it's too bright, replace with a higher value.
 - Use mini or micro 2A car fuse with appropriate fuse holder. See note in the schematic. Use well known brand fuses, safety first!
 - 24V (2A) high quality power source is needed, recommended MeanWell GST60A24-P1J or alternative. You can also use 12V power source but the dots will be a little lazy.
