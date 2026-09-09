@@ -21,6 +21,12 @@
 - Use good, quality components for the 24V -> 3.3V step-down.
 - ESP8266 circuit is optional and is demarked on the PCB, you can skip it if you intend to use the board with a different MCU
 - STM32 USB connector is also optional, if you don't want to mess with the firmware, you can just flash the STM32 via SWD once and that's it. (only applies to V3)
+- Buttons can be ommited
+
+## V3X vs V3 board difference
+- V3X populates ESP-WROOM-02 module instead of less available ESP-M2 module used in V3. ESP-WROOM-02 also has 2M memory as opposed to 1M in ESP-M2.
+- V3X has slightly improved layout and is simplified (removed crystal and secondary USB connector)
+- V3X has added 4-pin JST connector for alternative power input. This can be more convenient with different enclosures or with BS110 displays as opposed to the barrel jack.
 
 ## Assembly notes for V2.1 board (deprecated)
 - Solder F2 fuse *AFTER* you set output voltage of the buck converter to 5V, 1117 LDO won't be happy getting fed 24V.
